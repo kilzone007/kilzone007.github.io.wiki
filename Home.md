@@ -1,1 +1,1 @@
-Welcome to the kilzone007.github.io wiki!
+Welcome to the new age of kilzone007.github.io wiki!
